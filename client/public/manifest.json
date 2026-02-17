@@ -1,0 +1,16 @@
+{
+    "name": "SRG life",
+    "short_name": "SRG life",
+    "description": "Personal project management tool",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f8fafc",
+    "theme_color": "#4263eb",
+    "icons": [
+        {
+            "src": "/vite.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ]
+}
